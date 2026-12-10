@@ -421,6 +421,7 @@ Country availability and fees change often, so check the linked official page be
 - [NOWPayments](https://nowpayments.io/pricing) - Non-custodial crypto checkout, invoices and subscriptions. Fees: 1% service fee.
 - [OpenNode](https://opennode.com/pricing/) - Bitcoin and Lightning payments with optional conversion to local currency.
 - [Strike](https://docs.strike.me/) - Bitcoin and Lightning payments API with fiat settlement in supported countries.
+- [TLY Pay](https://tlypay.com/pricing/) - Non-custodial crypto and stablecoin checkout across 9 networks that pays straight into the merchant's own wallet, with a REST API and 9 store plugins. Fees: 0% of sales; Free $0 (1 website or app), Business $49/month (up to 5), Enterprise (contact sales); network fees separate.
 
 ## Subscription and Billing Tools
 
